@@ -1,0 +1,1 @@
+var e=e=>e.toLowerCase().replaceAll(`ß`,`ss`).normalize(`NFD`).replace(/\p{Diacritic}/gu,``);function t(t,n,r){return e(t).split(/\s+/).filter(Boolean).every(e=>r!==void 0&&/^\d{1,2}[a-z]?$/.test(e)?r.replace(/^0/,``).startsWith(e.replace(/^0/,``))&&parseInt(r)===parseInt(e):n.includes(e))}export{t as n,e as t};

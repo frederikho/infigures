@@ -1,0 +1,1 @@
+import{t as e}from"./speichern.CFU5jY1I.js";for(let t of document.querySelectorAll(`select.wahl`)){let n=t.nextElementSibling;t.addEventListener(`change`,async()=>{await e(t,n,`stand`,{slug:t.dataset.slug,stand:t.value})?t.value=t.dataset.stand:(t.dataset.stand=t.value,t.dispatchEvent(new CustomEvent(`standgeaendert`,{bubbles:!0,detail:t.value})))})}

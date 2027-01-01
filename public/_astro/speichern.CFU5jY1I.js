@@ -1,0 +1,1 @@
+async function e(e,t,n,r){e.disabled=!0;let i=``;try{let e=await fetch(`/redaktion/${n}`,{method:`POST`,body:JSON.stringify(r)});e.ok||(i=await e.text())}catch{i=`Server nicht erreichbar`}return e.disabled=!1,t.textContent=i?`Nicht gespeichert: ${i}`:`Gespeichert`,t.classList.toggle(`fehler`,!!i),i}export{e as t};
